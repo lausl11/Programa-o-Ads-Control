@@ -1,0 +1,151 @@
+:root {
+    --color-primary: #14283F;
+    --color-secondary: #B99A68;
+    --color-background: #F7F6F2;
+    --color-white: #FFFFFF;
+    --color-text: #292929;
+    --color-muted: #777777;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==============================
+   HEADER - SOLARIUM
+============================== */
+
+.header {
+    width: 100%;
+    background-color: var(--color-primary);
+    padding: 21px 0;
+}
+
+/* Organização dos elementos */
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGOTIPO */
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--color-white);
+    margin-left: 8px;
+}
+
+.logo-name {
+    font-family: var(--font-heading);
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.logo-subtitle {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: var(--color-secondary);
+}
+
+/* MENU */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.nav-menu a {
+    color: var(--color-white);
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--color-secondary);
+}
+
+/* BOTÃO DE CONTATO */
+
+.header-contact {
+    padding: 10px 22px;
+    border: 1px solid var(--color-secondary);
+    color: var(--color-white);
+    font-size: 20px;
+    transition: 0.3s;
+    margin-right: 12px;
+}
+
+.header-contact:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+
+/* =================================
+   ANIMAÇÕES GLOBAIS
+================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Animação da esquerda */
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-40px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal-left.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Animação da direita */
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(40px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal-right.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Respeita usuários que preferem menos movimento */
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal-left,
+    .reveal-right {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

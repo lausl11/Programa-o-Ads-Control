@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solarium</title>
+    <link rel="stylesheet" href="/public/css/global.css">
+    <link rel="stylesheet" href="/public/css/home.css">
+</head>
+<body>
+    
+<header class="header">
+
+    <div class="container header-content">
+
+        <!-- LOGOTIPO -->
+        <a href="home.html" class="logo">
+            <span class="logo-name">SOLARIUM</span>
+            <span class="logo-subtitle">IMÓVEIS</span>
+        </a>
+
+        <!-- MENU DE NAVEGACAO -->
+        <nav class="nav-menu">
+
+            <a href="home.html" class="active">Início</a>
+
+            <a href="imoveis.html">Imóveis</a>
+
+            <a href="sobreNos.html">Sobre nós</a>
+
+        </nav>
+
+        <!-- BOTÃO DE CONTATO -->
+        <a href="sobreNos.html#contato" class="header-contact reveal-right">
+            Fale conosco
+        </a>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <section class="hero" >
+
+        <div class="hero-content container">
+            
+            <span  class="hero-eyebrow">
+                SOLARIUM IMÓVEIS · DESDE 1992
+            </span>
+
+            <h1 class="reveal-left">
+                ENCONTRE SEU<br>
+                <span>PRÓXIMO LAR.</span>
+            </h1>
+
+            <p class="reveal-left">
+                Descubra oportunidades únicas e encontre
+                o imóvel ideal para viver novas histórias
+                no litoral.
+            </p>
+
+            <a href="imoveis.html" class="hero-button" >
+                EXPLORAR IMÓVEIS
+                <span class="reveal-left">→</span>
+            </a>
+
+        </div>
+
+    </section>
+
+    
+<section class="property-search reveal">
+
+    <div class="search-fields">
+
+        <!-- FINALIDADE -->
+        <div class="search-item">
+            <label for="purpose">IMÓVEL PARA</label>
+
+            <select id="purpose">
+                <option value="">Venda ou locação</option>
+                <option value="venda">Venda</option>
+                <option value="locacao">Locação</option>
+            </select>
+        </div>
+
+        <!-- TIPO -->
+        <div class="search-item">
+            <label for="property-type">TIPO DO IMÓVEL</label>
+
+            <select id="property-type">
+                <option value="">Todos os tipos</option>
+                <option value="casa">Casa</option>
+                <option value="apartamento">Apartamento</option>
+                <option value="terreno">Terreno</option>
+                <option value="comercial">Comercial</option>
+                <option value="sobrado">Sobrado</option>
+            </select>
+        </div>
+
+        <!-- CIDADE -->
+        <div class="search-item">
+            <label for="city">CIDADE</label>
+
+            <select id="city">
+                <option value="">Todas as cidades</option>
+                <option value="bertioga">Bertioga</option>
+                <option value="guaruja">Guarujá</option>
+                <option value="guarulhos">Guarulhos</option>
+                <option value="itanhaem">Itanhaém</option>
+                <option value="itariri">Itariri</option>
+                <option value="peruibe">Peruíbe</option>
+            </select>
+        </div>
+
+        <!-- BAIRRO -->
+        <div class="search-item">
+            <label for="neighborhood">BAIRRO</label>
+
+            <select id="neighborhood">
+                <option value="">Todos os bairros</option>
+
+                <option value="balneario-barra-jangada">Balneário Barra Jangada</option>
+                <option value="balneario-beatriz">Balneário Beatriz</option>
+                <option value="balneario-california">Balneário Califórnia</option>
+                <option value="balneario-diplomata">Balneário Diplomata</option>
+                <option value="balneario-gaivota">Balneário Gaivota</option>
+                <option value="balneario-jequitiba">Balneário Jequitibá</option>
+                <option value="balneario-josedy">Balneário Josedy</option>
+                <option value="balneario-marrocos">Balneário Marrocos</option>
+
+                <option value="casa-branca">Casa Branca</option>
+                <option value="centro">Centro</option>
+
+                <option value="chacara-bopiranga">Chácara Bopiranga</option>
+                <option value="chacara-cibratel">Chácara Cibratel</option>
+                <option value="chacara-paranapuan">Chácara Paranapuan</option>
+                <option value="chacara-sao-fernando">Chácara São Fernando</option>
+
+                <option value="cibratel-i">Cibratel I</option>
+
+                <option value="jardim-edel">Jardim Edel</option>
+                <option value="jardim-grandesp">Jardim Grandesp</option>
+                <option value="jardim-guacira">Jardim Guacira</option>
+                <option value="jardim-imperador">Jardim Imperador</option>
+                <option value="jardim-jamaica">Jardim Jamaica</option>
+                <option value="jardim-lindomar">Jardim Lindomar</option>
+                <option value="jardim-luiza-mar">Jardim Luiza Mar</option>
+                <option value="jardim-luizamar">Jardim Luizamar</option>
+                <option value="jardim-marilu">Jardim Marilu</option>
+                <option value="jardim-regina">Jardim Regina</option>
+                <option value="jardim-sao-fernando">Jardim São Fernando</option>
+                <option value="jardim-sao-joao">Jardim São João</option>
+                <option value="jardim-sao-luis">Jardim São Luís</option>
+                <option value="jardim-suarao">Jardim Suarão</option>
+                <option value="jardim-valeria">Jardim Valéria</option>
+
+                <option value="nossa-senhora-sion">Nossa Senhora Sion</option>
+            </select>
+        </div>
+
+    </div>
+
+    <!-- FAIXA DE PREÇO -->
+    <div class="price-filter">
+
+        <div class="price-heading">
+            <label>FAIXA DE PREÇO</label>
+
+            <div class="price-values">
+                <span id="min-price-label">R$ 100.000</span>
+                <span id="max-price-label">R$ 5.000.000+</span>
+            </div>
+        </div>
+
+        <div class="range-container">
+
+            <div class="range-track"></div>
+            <div class="range-progress" id="range-progress"></div>
+
+            <input
+                type="range"
+                id="min-price"
+                min="200000"
+                max="4000000"
+                step="50000"
+                value="200000"
+                aria-label="Preço mínimo"
+            >
+
+            <input
+                type="range"
+                id="max-price"
+                min="200000"
+                max="4000000"
+                step="50000"
+                value="4000000"
+                aria-label="Preço máximo"
+            >
+
+        </div>
+
+    </div>
+
+    <!-- PESQUISAR -->
+    <button type="button" class="search-button">
+        <span>⌕</span>
+        PESQUISAR
+    </button>
+
+</section>
+
+
+<!-- IMÓVEIS EM DESTAQUE -->
+<section class="properties-section reveal">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>PORTFÓLIO SOLARIUM</span>
+            <h2>Imóveis em destaque</h2>
+            <p>Encontre o imóvel ideal para você.</p>
+        </div>
+
+        <div class="properties-grid">
+
+            <!-- CARD 1 -->
+    <article class="property-card">
+        <div class="property-image">
+            <img src="" alt="Foto do imóvel">
+            <span class="property-video">▶ IMÓVEL COM VÍDEO</span>
+        </div>
+
+        <div class="property-info">
+            <h3>Tipo do imóvel para <strong>Finalidade</strong></h3>
+            <p class="property-location">📍 Cidade · Bairro</p>
+
+            <div class="property-features">
+                <div>
+                    <svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg>
+                    <small>Dorm.</small><strong>—</strong>
+                </div>
+                <div>
+                    <svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg>
+                    <small>Suítes</small><strong>—</strong>
+                </div>
+                <div>
+                    <svg viewBox="0 0 24 24"><path d="M5 11l2-5h10l2 5M3 11h18v7H3zM6 18v2m12-2v2M6 14h.01M18 14h.01"/></svg>
+                    <small>Vagas</small><strong>—</strong>
+                </div>
+                <div>
+                    <svg viewBox="0 0 24 24"><path d="M4 12h16v8H4zM6 12V7a2 2 0 0 1 4 0v5M4 16h16"/></svg>
+                    <small>Banheiros</small><strong>—</strong>
+                </div>
+                <div>
+                    <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 10h6V4M14 20v-6h6"/></svg>
+                    <small>Área</small><strong>—</strong>
+                </div>
+            </div>
+
+            <div class="property-prices">
+                <div><span>VENDA</span><strong>—</strong></div>
+                <div><span>ALUGUEL</span><strong>—</strong></div>
+                <div><span>TEMPORADA</span><strong>—</strong></div>
+            </div>
+
+            <a href="#" class="property-button">SAIBA MAIS INFORMAÇÕES</a>
+        </div>
+    </article>
+
+    <!-- CARD 2 -->
+    <article class="property-card">
+        <div class="property-image">
+            <img src="" alt="Foto do imóvel">
+            <span class="property-video">▶ IMÓVEL COM VÍDEO</span>
+        </div>
+        <div class="property-info">
+            <h3>Tipo do imóvel para <strong>Finalidade</strong></h3>
+            <p class="property-location">📍 Cidade · Bairro</p>
+            <div class="property-features">
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Dorm.</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Suítes</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M5 11l2-5h10l2 5M3 11h18v7H3zM6 18v2m12-2v2M6 14h.01M18 14h.01"/></svg><small>Vagas</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 12h16v8H4zM6 12V7a2 2 0 0 1 4 0v5M4 16h16"/></svg><small>Banheiros</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 10h6V4M14 20v-6h6"/></svg><small>Área</small><strong>—</strong></div>
+            </div>
+            <div class="property-prices">
+                <div><span>VENDA</span><strong>—</strong></div>
+                <div><span>ALUGUEL</span><strong>—</strong></div>
+                <div><span>TEMPORADA</span><strong>—</strong></div>
+            </div>
+            <a href="#" class="property-button">SAIBA MAIS INFORMAÇÕES</a>
+        </div>
+    </article>
+
+    <!-- CARD 3 -->
+    <article class="property-card">
+        <div class="property-image">
+            <img src="" alt="Foto do imóvel">
+            <span class="property-video">▶ IMÓVEL COM VÍDEO</span>
+        </div>
+        <div class="property-info">
+            <h3>Tipo do imóvel para <strong>Finalidade</strong></h3>
+            <p class="property-location">📍 Cidade · Bairro</p>
+            <div class="property-features">
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Dorm.</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Suítes</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M5 11l2-5h10l2 5M3 11h18v7H3zM6 18v2m12-2v2M6 14h.01M18 14h.01"/></svg><small>Vagas</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 12h16v8H4zM6 12V7a2 2 0 0 1 4 0v5M4 16h16"/></svg><small>Banheiros</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 10h6V4M14 20v-6h6"/></svg><small>Área</small><strong>—</strong></div>
+            </div>
+            <div class="property-prices">
+                <div><span>VENDA</span><strong>—</strong></div>
+                <div><span>ALUGUEL</span><strong>—</strong></div>
+                <div><span>TEMPORADA</span><strong>—</strong></div>
+            </div>
+            <a href="#" class="property-button">SAIBA MAIS INFORMAÇÕES</a>
+        </div>
+    </article>
+
+    <!-- CARD 4 -->
+    <article class="property-card">
+        <div class="property-image">
+            <img src="" alt="Foto do imóvel">
+            <span class="property-video">▶ IMÓVEL COM VÍDEO</span>
+        </div>
+        <div class="property-info">
+            <h3>Tipo do imóvel para <strong>Finalidade</strong></h3>
+            <p class="property-location">📍 Cidade · Bairro</p>
+            <div class="property-features">
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Dorm.</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Suítes</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M5 11l2-5h10l2 5M3 11h18v7H3zM6 18v2m12-2v2M6 14h.01M18 14h.01"/></svg><small>Vagas</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 12h16v8H4zM6 12V7a2 2 0 0 1 4 0v5M4 16h16"/></svg><small>Banheiros</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 10h6V4M14 20v-6h6"/></svg><small>Área</small><strong>—</strong></div>
+            </div>
+            <div class="property-prices">
+                <div><span>VENDA</span><strong>—</strong></div>
+                <div><span>ALUGUEL</span><strong>—</strong></div>
+                <div><span>TEMPORADA</span><strong>—</strong></div>
+            </div>
+            <a href="#" class="property-button">SAIBA MAIS INFORMAÇÕES</a>
+        </div>
+    </article>
+
+    <!-- CARD 5 -->
+    <article class="property-card">
+        <div class="property-image">
+            <img src="" alt="Foto do imóvel">
+            <span class="property-video">▶ IMÓVEL COM VÍDEO</span>
+        </div>
+        <div class="property-info">
+            <h3>Tipo do imóvel para <strong>Finalidade</strong></h3>
+            <p class="property-location">📍 Cidade · Bairro</p>
+            <div class="property-features">
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Dorm.</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Suítes</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M5 11l2-5h10l2 5M3 11h18v7H3zM6 18v2m12-2v2M6 14h.01M18 14h.01"/></svg><small>Vagas</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 12h16v8H4zM6 12V7a2 2 0 0 1 4 0v5M4 16h16"/></svg><small>Banheiros</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 10h6V4M14 20v-6h6"/></svg><small>Área</small><strong>—</strong></div>
+            </div>
+            <div class="property-prices">
+                <div><span>VENDA</span><strong>—</strong></div>
+                <div><span>ALUGUEL</span><strong>—</strong></div>
+                <div><span>TEMPORADA</span><strong>—</strong></div>
+            </div>
+            <a href="#" class="property-button">SAIBA MAIS INFORMAÇÕES</a>
+        </div>
+    </article>
+
+    <!-- CARD 6 -->
+    <article class="property-card">
+        <div class="property-image">
+            <img src="" alt="Foto do imóvel">
+            <span class="property-video">▶ IMÓVEL COM VÍDEO</span>
+        </div>
+        <div class="property-info">
+            <h3>Tipo do imóvel para <strong>Finalidade</strong></h3>
+            <p class="property-location">📍 Cidade · Bairro</p>
+            <div class="property-features">
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Dorm.</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M3 20V9h18v11M3 14h18M6 9V5h5v4M3 18h18"/></svg><small>Suítes</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M5 11l2-5h10l2 5M3 11h18v7H3zM6 18v2m12-2v2M6 14h.01M18 14h.01"/></svg><small>Vagas</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 12h16v8H4zM6 12V7a2 2 0 0 1 4 0v5M4 16h16"/></svg><small>Banheiros</small><strong>—</strong></div>
+                <div><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 10h6V4M14 20v-6h6"/></svg><small>Área</small><strong>—</strong></div>
+            </div>
+            <div class="property-prices">
+                <div><span>VENDA</span><strong>—</strong></div>
+                <div><span>ALUGUEL</span><strong>—</strong></div>
+                <div><span>TEMPORADA</span><strong>—</strong></div>
+            </div>
+            <a href="#" class="property-button">SAIBA MAIS INFORMAÇÕES</a>
+        </div>
+    </article>
+
+</div>
+
+
+
+
+
+
+
+
+</main>
+
+<script src="/public/JS/home.js"></script>
+
+</body>
+</html>
