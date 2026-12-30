@@ -11,26 +11,25 @@ const observer = new IntersectionObserver((entries) => {
 
     entries.forEach((entry) => {
 
-        if (entry.isIntersecting) {
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.15) {
 
             entry.target.classList.add("active");
 
-            observer.unobserve(entry.target);
+        } else {
+
+            entry.target.classList.remove("active");
 
         }
 
     });
 
 }, {
-    threshold: 0.15
+    threshold: [0, 0.15]
 });
 
 revealElements.forEach((element) => {
     observer.observe(element);
 });
-
-
-
 
 // =================================
 // FILTRO DE PREÇO
@@ -176,5 +175,58 @@ citySelect.addEventListener("change", function () {
         neighborhoodSelect.appendChild(option);
 
     });
+
+});
+
+
+// MENU HAMBÚRGUER
+
+const menuToggle = document.getElementById("menu-toggle");
+const navMenu = document.getElementById("nav-menu");
+
+menuToggle.addEventListener("click", () => {
+
+    const isOpen = navMenu.classList.toggle("open");
+
+    menuToggle.classList.toggle("active", isOpen);
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Fechar menu" : "Abrir menu"
+    );
+
+});
+
+// FECHAR AO CLICAR EM UM LINK
+
+navMenu.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navMenu.classList.remove("open");
+        menuToggle.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Abrir menu");
+
+    });
+
+});
+
+// FECHAR COM ESC
+
+document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape") {
+
+        navMenu.classList.remove("open");
+        menuToggle.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Abrir menu");
+
+    }
 
 });

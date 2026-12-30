@@ -6,21 +6,36 @@
     <title>Solarium</title>
     <link rel="stylesheet" href="/public/css/global.css">
     <link rel="stylesheet" href="/public/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     
 <header class="header">
 
+   
+
     <div class="container header-content">
 
         <!-- LOGOTIPO -->
         <a href="home.html" class="logo">
-            <span class="logo-name">SOLARIUM</span>
-            <span class="logo-subtitle">IMÓVEIS</span>
+            <img src="/assets/images/logo.png" alt="Logo da Solarium Imóveis">
         </a>
 
-        <!-- MENU DE NAVEGACAO -->
-        <nav class="nav-menu">
+        <!-- BOTÃO HAMBÚRGUER -->
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <!-- MENU DE NAVEGAÇÃO -->
+        <nav class="nav-menu" id="nav-menu">
 
             <a href="home.html" class="active">Início</a>
 
@@ -28,16 +43,16 @@
 
             <a href="sobreNos.html">Sobre nós</a>
 
-        </nav>
+            <a href="sobreNos.html#contato" class="header-contact">
+                Fale conosco
+            </a>
 
-        <!-- BOTÃO DE CONTATO -->
-        <a href="sobreNos.html#contato" class="header-contact reveal-right">
-            Fale conosco
-        </a>
+        </nav>
 
     </div>
 
 </header>
+
 
 
 <main>
@@ -219,7 +234,7 @@
     <div class="container">
 
         <div class="section-heading">
-            <span>PORTFÓLIO SOLARIUM</span>
+            
             <h2>Imóveis em destaque</h2>
             <p>Encontre o imóvel ideal para você.</p>
         </div>
@@ -398,13 +413,140 @@
 </div>
 
 
+<!-- SOBRE NÓS -->
 
+<section class="about-section reveal">
+    <div class="container about-content">
+
+        <div class="about-image reveal-left">
+            <img
+                src="/assets/images/quemsomos.png"
+                alt="Imóvel da Solarium Imóveis"
+            >
+        </div>
+
+        <div class="about-text">
+
+            <span class="about-eyebrow">
+                SOLARIUM IMÓVEIS · DESDE 1992
+            </span>
+
+            <h2>
+                Experiência que aproxima você
+                <span>do seu novo lar.</span>
+            </h2>
+
+            <p>
+                Há mais de três décadas, a Solarium Imóveis
+                conecta pessoas a oportunidades no mercado
+                imobiliário do litoral sul paulista. Com uma
+                equipe especializada e atendimento dedicado,
+                oferecemos soluções para quem deseja comprar,
+                vender ou investir em imóveis.
+            </p>
+
+            <a href="sobreNos.html" class="about-button">
+                CONHEÇA NOSSA EMPRESA
+            </a>
+
+        </div>
+
+    </div>
+</section>
 
 
 
 
 
 </main>
+
+
+<footer class="footer">
+
+    <div class="container footer-container">
+
+        <!-- IDENTIDADE E REDES SOCIAIS -->
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="home.html" class="footer-logo">
+                    <span>SOLARIUM</span>
+                    <small>IMÓVEIS</small>
+                </a>
+
+                <p>
+                    Há mais de três décadas conectando
+                    pessoas a novos começos.
+                </p>
+            </div>
+
+            <div class="footer-social">
+                <a href="https://www.instagram.com/solariumimoveis/" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/p/solarium-imoveis-100064149817518/" target="_blank" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.youtube.com/@SolariumIm%C3%B3veisItanha%C3%A9m" target="_blank"  aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- FRASE DE DESTAQUE -->
+        <div class="footer-phrase">
+            <h2>Encontre seu lugar. Construa sua história.</h2>
+            <span></span>
+        </div>
+
+        <!-- COLUNAS -->
+        <div class="footer-content">
+
+            <div class="footer-column">
+                <h3>A EMPRESA</h3>
+                <a href="sobre-nos.html">Quem somos</a>
+                <a href="sobre-nos.html">Nossa história</a>
+                <a href="sobre-nos.html">Nossa equipe</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>NAVEGAÇÃO</h3>
+                <a href="home.html">Início</a>
+                <a href="imoveis.html">Imóveis</a>
+                <a href="sobre-nos.html">Sobre nós</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>CONTATO</h3>
+                <a href="tel:+551334251090">
+                    (13) 3425-1090
+                </a>
+                <a href="https://wa.me/551334251090">
+                    WhatsApp
+                </a>
+            </div>
+
+            <div class="footer-column">
+                <h3>ENDEREÇO</h3>
+                <p>
+                    Av. Clara Martins Zwarg, 1605<br>
+                    Bopiranga · Itanhaém/SP
+                </p>
+            </div>
+
+        </div>
+
+        <!-- RODAPÉ INFERIOR -->
+        <div class="footer-bottom">
+            <p>© 2026 Solarium Imóveis. Todos os direitos reservados.</p>
+            <span>CRECI 41005-F</span>
+        </div>
+
+    </div>
+
+</footer>
+
 
 <script src="/public/JS/home.js"></script>
 
